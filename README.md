@@ -3,13 +3,13 @@
   <img src="assets/banner-light.svg" alt="Sina Mohammadpour Farshbaf. Maps, business platforms and energy forecasting" width="100%">
 </picture>
 
-I build business systems, process automation and websites, mostly with Python and React and mostly for Persian-language, right-to-left use. I also do research on energy forecasting and battery storage.
+I build business systems, process automation and websites for companies, mostly with Python and React and mostly for Persian-language, right-to-left use. I also do research on energy forecasting and battery storage.
 
 **Contact:** [sinampf84@gmail.com](mailto:sinampf84@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sina-farshabf-b59303298)
 
 ## Selected projects
 
-I wrote these three systems on my own. Their repositories are private, so product names, client names and real data are left out.
+I wrote these three systems on my own. The repositories are private, so I leave out company and product names. The system screenshots show sample data, with the interface translated into English where the original is Persian.
 
 ### Industrial marketplace
 
@@ -17,7 +17,7 @@ A platform that takes an industrial order from request to tender, inspection and
 
 <img src="assets/marketplace.png" alt="Analytics page with request counts, response time, acceptance rate, a monthly chart and a funnel" width="100%">
 
-<sub>The analytics page, filled with sample data.</sub>
+<sub>The analytics page: requests, bids, tenders and the case funnel.</sub>
 
 - Workflow steps are stored as data and checked by rules, so a process can change without rewriting the engine.
 - A tender cannot be awarded below a minimum number of bids, and choosing a more expensive bid needs a written reason.
@@ -30,10 +30,6 @@ A platform that takes an industrial order from request to tender, inspection and
 
 Plans delivery rounds for managers and guides each courier on a phone.
 
-<img src="assets/route-planner.png" alt="Route editor showing a numbered delivery round along a street grid, with settings for the courier and travel mode" width="100%">
-
-<sub>A round of 176 stops in a made-up neighbourhood. The interface is in Persian.</sub>
-
 - Routes follow the real street network, and dead ends are detected so that each alley is served in one visit.
 - Managers compare a shortest route, clockwise and anticlockwise routes and the traditional order before assigning one.
 - Couriers see the next stop and record each delivery. Records made offline are sent later with their original time.
@@ -45,6 +41,10 @@ Plans delivery rounds for managers and guides each courier on a phone.
 
 A map-based system for surveying every land parcel in a city, from fieldwork to approval.
 
+<img src="assets/field-survey.png" alt="Map of land parcels coloured by review status, with a count of approved, waiting, rejected and unsurveyed parcels" width="100%">
+
+<sub>Survey progress in a made-up district. Each parcel is coloured by its review status.</sub>
+
 - Surveyors can download a project's maps, parcels and suggestions, then work without a connection.
 - Aerial and drone imagery is used to suggest form values, which the surveyor confirms or corrects.
 - Editors can split, merge and measure parcels on the map, and exchange data as KML, DXF, GeoJSON and Excel.
@@ -55,12 +55,36 @@ A map-based system for surveying every land parcel in a city, from fieldwork to 
 
 ## Other projects
 
-| Project | My part | What it does | Built with |
-|---|---|---|---|
-| Company ERP | Team member | Projects, attendance, letters, finance and tenders for a consulting company, with a self-hosted AI assistant | FastAPI, PostgreSQL, React |
-| Corporate website | Team member | A company site whose content is edited in its own admin panel | Next.js, FastAPI, PostgreSQL |
-| Land-surveying workspace | Sole developer | Property files, DXF and KML conversion, ground-distance correction, site plans and Word reports | FastAPI, React, Leaflet, ezdxf |
-| Software agency website | Sole developer | A public site in English, Persian, Turkish and German | Next.js, TypeScript, Prisma |
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/erp.png" alt="Project page with task progress, budget and a task list" width="100%"><br>
+<b>Company ERP</b> · team project<br>
+Projects, attendance, letters, finance and tenders for a consulting company, with a self-hosted AI assistant.<br>
+<sub>FastAPI, PostgreSQL, React</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/land-surveying.png" alt="Site plan with side lengths and a UTM grid, ready to print" width="100%"><br>
+<b>Land-surveying workspace</b> · sole developer<br>
+Property files, DXF and KML conversion, ground-distance correction, site plans and Word reports.<br>
+<sub>FastAPI, React, Leaflet, ezdxf</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/corporate-website.png" alt="Services page of an engineering company website" width="100%"><br>
+<b>Corporate website</b> · team project<br>
+A site for an industrial company, with content edited in its own admin panel.<br>
+<sub>Next.js, FastAPI, PostgreSQL</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/agency-website.png" alt="Dark home page with a large headline" width="100%"><br>
+<b>Software agency website</b> · sole developer<br>
+A public site in English, Persian, Turkish and German.<br>
+<sub>Next.js, TypeScript, Prisma</sub>
+</td>
+</tr>
+</table>
 
 ## Research code
 
