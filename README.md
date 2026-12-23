@@ -41,9 +41,9 @@ Plans delivery rounds for managers and guides each courier on a phone.
 
 A map-based system for surveying every land parcel in a city, from fieldwork to approval.
 
-<img src="assets/field-survey.png" alt="Map of land parcels coloured by review status, with a count of approved, waiting, rejected and unsurveyed parcels" width="100%">
+<img src="assets/field-survey.jpg" alt="Aerial photo of a neighbourhood with land parcels coloured by review status, and a side panel where a reviewer approves one parcel" width="100%">
 
-<sub>Survey progress in a made-up district. Each parcel is coloured by its review status.</sub>
+<sub>Reviewing one parcel in a sample district. Green is approved, yellow is waiting, blue needs changes, red is rejected. Parcels and records are made up. Aerial imagery © <a href="https://www.linz.govt.nz">LINZ</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Outlines are based on data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, <a href="https://overturemaps.org">Overture Maps</a>.</sub>
 
 - Surveyors can download a project's maps, parcels and suggestions, then work without a connection.
 - Aerial and drone imagery is used to suggest form values, which the surveyor confirms or corrects.
@@ -71,14 +71,16 @@ Property files, DXF and KML conversion, ground-distance correction, site plans a
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/corporate-website.png" alt="Services page of an engineering company website" width="100%"><br>
+<td colspan="2" valign="top">
+<img src="assets/corporate-website.jpg" alt="Home page section with photos of the industries served" width="49%"> <img src="assets/corporate-website-industries.jpg" alt="Industries page with a photo of a water treatment plant" width="49%"><br>
 <b>Corporate website</b> · team project<br>
 A site for an industrial company, with content edited in its own admin panel.<br>
 <sub>Next.js, FastAPI, PostgreSQL</sub>
 </td>
-<td width="50%" valign="top">
-<img src="assets/agency-website.png" alt="Dark home page with a large headline" width="100%"><br>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<img src="assets/agency-website.png" alt="Dark home page with a large headline" width="49%"> <img src="assets/agency-website-services.png" alt="Services page with cards" width="49%"><br>
 <b>Software agency website</b> · sole developer<br>
 A public site in English, Persian, Turkish and German.<br>
 <sub>Next.js, TypeScript, Prisma</sub>
