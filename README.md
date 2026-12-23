@@ -5,7 +5,7 @@
 
 I build business systems, process automation and websites for companies, mostly with Python and React and mostly for Persian-language, right-to-left use. I also do research on energy forecasting and battery storage.
 
-**Contact:** [sinampf84@gmail.com](mailto:sinampf84@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sina-farshabf-b59303298)
+**Contact:** [sinampf84@gmail.com](mailto:sinampf84@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sina-mohammadpour-farshbaf-b59303298)
 
 ## Selected projects
 
