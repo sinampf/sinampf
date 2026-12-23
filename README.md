@@ -9,7 +9,7 @@ I build business systems, process automation and websites for companies, mostly 
 
 ## Selected projects
 
-I wrote these three systems on my own. The repositories are private, so I leave out company and product names. The system screenshots show sample data, with the interface translated into English where the original is Persian.
+I wrote these four systems on my own. The repositories are private, so I leave out company and product names. The system screenshots show sample data, with the interface translated into English where the original is Persian.
 
 ### Industrial marketplace
 
@@ -25,6 +25,21 @@ A platform that takes an industrial order from request to tender, inspection and
 - Buyers and suppliers never see each other's prices, and automated tests check this.
 
 `Django` `Django Ninja` `Celery` `Redis` `PostgreSQL` `React`
+
+### B2B tender platform
+
+Takes an engineering company from a public tender notice to a submitted bid, a contract and its payments.
+
+<img src="assets/tender-platform.png" alt="Tender workspace with seven steps, a fit score, a predicted chance to win and a task list with owners and deadlines" width="100%">
+
+<sub>One tender in its seven-step workspace, with a fit score and a predicted chance to win.</sub>
+
+- A radar collects public tender notices, and text is read from PDF, Word, Excel and scanned Persian documents.
+- Each tender gets a fit score with reasons. Bidding against a "no-go" result needs a written justification.
+- Similar past projects and suitable experts are suggested, each with the reason it was picked.
+- Models trained on past results predict the chance to win, and everything runs on the company's own server.
+
+`FastAPI` `SQLAlchemy` `React` `CatBoost` `scikit-learn` `Tesseract`
 
 ### Postal route planner
 
